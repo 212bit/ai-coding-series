@@ -1,0 +1,10 @@
+baseURL = "https://github.com/212bit/ai-coding-series.git"
+languageCode = "en-us"
+title = "AI 编程系列"
+theme = "ananke"
+
+[params]
+  description = "探索 AI 如何提升程序员编程效率，改变开发方式。"
+  author = "fuyuanwu"
+  date = "2025-10-19"
+  cover = "/images/cover.jpg"
